@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "976495103052",
+    "project_id": "monapp-e513d",
+    "storage_bucket": "monapp-e513d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:976495103052:android:f6c73d45c2103f621a78e9",
+        "android_client_info": {
+          "package_name": "notification.Valide.Android"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "976495103052-46ibscubi0khndkcclkum4jv94g8k33d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "notification.Valide.Android",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "976495103052-r4cjtch42mumtq5p971it4nl449gk5kb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOOxjcWizV44tY241XiChyL2MDteWdLK8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "976495103052-98bgc6hj4itsjjag40pbjjqm12cu0v4v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
